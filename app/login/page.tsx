@@ -94,9 +94,15 @@ export default function LoginPage() {
   const [password, setPassword] = useState("");
   const [showPwd, setShowPwd] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
 
   function handleLogin(e: React.FormEvent) {
     e.preventDefault();
+    if (password !== "8888888") {
+      setError("密码错误，请重试");
+      return;
+    }
+    setError("");
     setLoading(true);
     setTimeout(() => {
       setLoading(false);
@@ -401,6 +407,21 @@ export default function LoginPage() {
                 <EyeIcon open={showPwd} />
               </button>
             </div>
+
+            {/* 错误提示 */}
+            {error && (
+              <div style={{
+                padding: "10px 16px",
+                background: "rgba(248,113,113,0.1)",
+                border: "1px solid rgba(248,113,113,0.3)",
+                borderRadius: 10,
+                color: "#f87171",
+                fontSize: 13,
+                fontWeight: 600,
+              }}>
+                {error}
+              </div>
+            )}
 
             {/* POWER ON 按钮 */}
             <button
