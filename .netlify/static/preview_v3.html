@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>POWERLINK | The Kinetic Surge</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#004e5c",
+              "secondary": "#4cd7f6",
+              "error-container": "#93000a",
+              "surface-container": "#1a1f32",
+              "on-tertiary-fixed-variant": "#454747",
+              "surface-tint": "#adc6ff",
+              "on-primary-container": "#00285d",
+              "surface-container-high": "#24293c",
+              "surface-container-lowest": "#080d1f",
+              "on-primary": "#002e6a",
+              "on-primary-fixed-variant": "#004395",
+              "outline-variant": "#424754",
+              "on-surface": "#dde1fb",
+              "secondary-fixed-dim": "#4cd7f6",
+              "primary": "#adc6ff",
+              "inverse-surface": "#dde1fb",
+              "on-tertiary": "#2f3131",
+              "on-secondary-fixed": "#001f26",
+              "on-error": "#690005",
+              "surface-container-highest": "#2f3448",
+              "outline": "#8c909f",
+              "on-background": "#dde1fb",
+              "secondary-fixed": "#acedff",
+              "on-secondary-container": "#00424e",
+              "secondary-container": "#03b5d3",
+              "on-error-container": "#ffdad6",
+              "primary-fixed-dim": "#adc6ff",
+              "tertiary-fixed-dim": "#c6c6c7",
+              "surface-variant": "#2f3448",
+              "tertiary-container": "#909191",
+              "error": "#ffb4ab",
+              "surface-bright": "#33384c",
+              "on-tertiary-container": "#282a2a",
+              "on-tertiary-fixed": "#1a1c1c",
+              "background": "#0d1225",
+              "tertiary-fixed": "#e2e2e2",
+              "surface-dim": "#0d1225",
+              "surface-container-low": "#161b2d",
+              "surface": "#0d1225",
+              "tertiary": "#c6c6c7",
+              "inverse-primary": "#005ac2",
+              "primary-container": "#4d8eff",
+              "primary-fixed": "#d8e2ff",
+              "on-primary-fixed": "#001a42",
+              "on-surface-variant": "#c2c6d6",
+              "on-secondary": "#003640",
+              "inverse-on-surface": "#2b3043"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Space Grotesk"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0d1225;
+            font-family: 'Space Grotesk', sans-serif;
+            margin: 0;
+            overflow: hidden;
+        }
+        .hex-grid {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='49' viewBox='0 0 28 49'%3E%3Cpath d='M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5zM3 17.33v13.34l11 6.35 11-6.35V17.33l-11-6.35-11 6.35z' fill='%3C#adc6ff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        .electric-arc {
+            filter: blur(40px);
+            background: linear-gradient(135deg, rgba(173, 198, 255, 0) 0%, rgba(173, 198, 255, 0.8) 50%, rgba(76, 215, 246, 0.9) 100%);
+            transform: rotate(-15deg) scale(1.5);
+        }
+        .kinetic-glow {
+            box-shadow: 0 0 40px rgba(77, 142, 255, 0.4);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface select-none">
+<!-- TOP HERO SECTION (55%) -->
+<section class="relative h-[486px] w-full bg-[#04081a] overflow-hidden flex flex-col items-center justify-center pt-12">
+<!-- Hexagonal Background Overlay -->
+<div class="absolute inset-0 hex-grid opacity-30"></div>
+<!-- Abstract Electric Arc -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="electric-arc w-[120%] h-16 absolute top-1/2 left-[-10%] opacity-60"></div>
+<div class="electric-arc w-[100%] h-8 absolute top-[48%] left-[5%] opacity-40 blur-[60px]"></div>
+<!-- Secondary Cyan Streak -->
+<div class="absolute top-1/2 left-0 w-full h-[2px] bg-secondary opacity-20 blur-[2px] rotate-[-12deg]"></div>
+</div>
+<!-- Branding Content -->
+<div class="relative z-10 text-center px-6">
+<h1 class="text-6xl md:text-8xl font-bold tracking-tighter text-white mb-2 leading-none">
+                POWERLINK
+            </h1>
+<p class="text-xs md:text-sm font-bold tracking-[0.3em] text-primary uppercase">
+                HIGH-PERFORMANCE GRID RECRUITMENT
+            </p>
+</div>
+<!-- Stat Chips (Bottom of Hero) -->
+<div class="absolute bottom-12 left-0 w-full flex justify-center gap-4 px-6">
+<div class="bg-surface-container-lowest/60 backdrop-blur-md border border-outline-variant/10 px-4 py-2 rounded-full flex items-center gap-2">
+<span class="text-[10px] font-bold text-on-surface/50 uppercase tracking-widest">4</span>
+<span class="text-[10px] font-medium text-white uppercase tracking-widest">Job Types</span>
+</div>
+<div class="bg-surface-container-lowest/60 backdrop-blur-md border border-outline-variant/10 px-4 py-2 rounded-full flex items-center gap-2">
+<span class="text-[10px] font-bold text-on-surface/50 uppercase tracking-widest">12</span>
+<span class="text-[10px] font-medium text-white uppercase tracking-widest">Scenarios</span>
+</div>
+<div class="bg-surface-container-lowest/60 backdrop-blur-md border border-outline-variant/10 px-4 py-2 rounded-full flex items-center gap-2">
+<span class="text-[10px] font-medium text-white uppercase tracking-widest">AI Assessment</span>
+</div>
+</div>
+</section>
+<!-- BOTTOM LOGIN PANEL (45%) -->
+<section class="relative h-[397px] w-full">
+<div class="absolute inset-0 bg-[#080e1c]/97 backdrop-blur-2xl rounded-t-[28px] border-t border-primary/30 flex flex-col items-center pt-8 px-8 md:px-12">
+<!-- Navigation Tabs -->
+<div class="flex gap-12 mb-10">
+<button class="relative group">
+<span class="text-xs font-bold tracking-widest text-white uppercase transition-colors">Worker Login</span>
+<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-1 h-1 bg-secondary rounded-full"></div>
+</button>
+<button class="relative group">
+<span class="text-xs font-bold tracking-widest text-on-surface/40 uppercase group-hover:text-on-surface/60 transition-colors">Enterprise</span>
+<!-- Dot hidden for inactive -->
+</button>
+</div>
+<!-- Login Form -->
+<form class="w-full max-w-md space-y-4">
+<!-- Phone Field -->
+<div class="relative group">
+<label class="block text-[10px] font-bold text-on-surface/40 uppercase tracking-widest mb-1 ml-1">Phone Number</label>
+<div class="flex items-center bg-[#060c1a] border border-outline-variant/10 rounded-lg px-4 py-4 group-focus-within:border-primary/50 transition-all duration-300">
+<span class="material-symbols-outlined text-primary mr-3 text-lg" data-icon="phone_iphone">phone_iphone</span>
+<input class="bg-transparent border-none p-0 w-full text-sm text-white focus:ring-0 placeholder:text-on-surface/20" placeholder="Enter registration phone" type="text"/>
+</div>
+</div>
+<!-- Password Field -->
+<div class="relative group">
+<label class="block text-[10px] font-bold text-on-surface/40 uppercase tracking-widest mb-1 ml-1">Password</label>
+<div class="flex items-center bg-[#060c1a] border border-outline-variant/10 rounded-lg px-4 py-4 group-focus-within:border-primary/50 transition-all duration-300">
+<span class="material-symbols-outlined text-primary mr-3 text-lg" data-icon="lock">lock</span>
+<input class="bg-transparent border-none p-0 w-full text-sm text-white focus:ring-0 placeholder:text-on-surface/20" placeholder="Enter secure password" type="password"/>
+</div>
+</div>
+<!-- Primary Action -->
+<button class="w-full bg-primary-container text-on-primary-container font-bold text-sm tracking-widest uppercase py-5 rounded-lg kinetic-glow hover:scale-[1.01] active:scale-[0.98] transition-all duration-200 mt-4">
+                    Initialize Connection
+                </button>
+<!-- Footer Links -->
+<div class="flex justify-between items-center px-1 mt-6">
+<a class="text-[10px] font-bold text-on-surface/30 uppercase tracking-widest hover:text-primary transition-colors" href="#">Forgot Access Code</a>
+<a class="text-[10px] font-bold text-primary uppercase tracking-widest hover:text-secondary transition-colors" href="#">Establish Account</a>
+</div>
+</form>
+</div>
+</section>
+<!-- Decorative Corner Element -->
+<div class="fixed top-6 left-6 pointer-events-none opacity-20">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="bolt">bolt</span>
+</div>
+<!-- Hidden Image Data Alts for System Reference -->
+<img class="hidden" data-alt="Cinematic high-contrast energy background with diagonal electric discharge and deep navy textures with subtle hexagonal mesh overlay" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+</body></html>

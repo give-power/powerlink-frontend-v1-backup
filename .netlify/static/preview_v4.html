@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PowerLink | DianliBao AI Talent</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-container": "#0566d9",
+              "on-primary-container": "#2f2a00",
+              "secondary-fixed": "#d8e2ff",
+              "on-secondary": "#002e6a",
+              "on-tertiary-container": "#002a51",
+              "secondary": "#adc6ff",
+              "on-surface-variant": "#c2c6d6",
+              "surface-container-low": "#161b2d",
+              "on-primary-fixed": "#1f1c00",
+              "surface-container-highest": "#2f3448",
+              "on-primary": "#363100",
+              "primary-fixed": "#f3e56c",
+              "on-surface": "#dde1fb",
+              "surface-tint": "#d6c953",
+              "on-secondary-fixed-variant": "#004395",
+              "on-secondary-fixed": "#001a42",
+              "surface-container-high": "#24293c",
+              "inverse-primary": "#686000",
+              "error": "#ffb4ab",
+              "primary-container": "#9e9320",
+              "on-secondary-container": "#e6ecff",
+              "on-tertiary-fixed-variant": "#004883",
+              "outline": "#8c909f",
+              "surface": "#0d1225",
+              "inverse-surface": "#dde1fb",
+              "tertiary-fixed-dim": "#a4c9ff",
+              "on-primary-fixed-variant": "#4e4800",
+              "tertiary": "#a4c9ff",
+              "inverse-on-surface": "#2b3043",
+              "surface-container": "#1a1f32",
+              "primary-fixed-dim": "#d6c953",
+              "surface-container-lowest": "#080d1f",
+              "on-tertiary": "#00315d",
+              "tertiary-fixed": "#d4e3ff",
+              "surface-bright": "#33384c",
+              "on-tertiary-fixed": "#001c39",
+              "on-background": "#dde1fb",
+              "secondary-fixed-dim": "#adc6ff",
+              "error-container": "#93000a",
+              "on-error-container": "#ffdad6",
+              "surface-variant": "#2f3448",
+              "background": "#0d1225",
+              "primary": "#d6c953",
+              "surface-dim": "#0d1225",
+              "outline-variant": "#424754",
+              "on-error": "#690005",
+              "tertiary-container": "#4c93e7"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .flicker-animation {
+            animation: flicker 3s infinite alternate;
+        }
+        @keyframes flicker {
+            0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+            20%, 22%, 24%, 55% { opacity: 0.8; }
+        }
+        .electric-arc {
+            filter: drop-shadow(0 0 12px rgba(214, 201, 83, 0.6)) drop-shadow(0 0 40px rgba(173, 198, 255, 0.4));
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-primary selection:text-on-primary min-h-screen flex flex-col overflow-hidden">
+<!-- TOP HERO SECTION (55%) -->
+<section class="relative h-[486px] w-full bg-[#04081a] flex flex-col items-center justify-center overflow-hidden">
+<!-- Abstract Pikachu Silhouette / Electric Arcs -->
+<div class="absolute inset-0 pointer-events-none flex items-center justify-center">
+<div class="relative w-full h-full max-w-2xl">
+<!-- Left Ear Glow -->
+<div class="absolute top-[15%] left-[25%] w-[2px] h-32 bg-primary electric-arc rotate-[-25deg] opacity-60"></div>
+<!-- Right Ear Glow -->
+<div class="absolute top-[15%] right-[25%] w-[2px] h-32 bg-primary electric-arc rotate-[25deg] opacity-60"></div>
+<!-- Bolt Tail Geometric Arcs -->
+<div class="absolute bottom-[20%] right-[10%] w-48 h-48 opacity-40">
+<svg class="w-full h-full text-secondary" viewbox="0 0 200 200">
+<path class="electric-arc flicker-animation" d="M40,160 L100,100 L80,100 L140,40" fill="none" stroke="currentColor" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<!-- Radial Gradient Overlay for Depth -->
+<div class="absolute inset-0 bg-gradient-to-t from-[#04081a] via-transparent to-transparent"></div>
+</div>
+<!-- Hero Content -->
+<div class="relative z-10 text-center px-6">
+<h1 class="font-headline font-bold text-5xl md:text-7xl tracking-tighter text-on-surface mb-2 drop-shadow-[0_0_15px_rgba(221,225,251,0.3)]">
+                POWERLINK
+            </h1>
+<p class="font-headline text-[10px] tracking-[0.3em] uppercase text-secondary font-semibold mb-12">
+                DIANLIBAO electric talent AI
+            </p>
+<!-- Stat Chips -->
+<div class="flex flex-wrap justify-center gap-3">
+<div class="bg-surface-container-low/60 backdrop-blur-md border border-outline-variant/20 px-4 py-1.5 rounded-full flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary shadow-[0_0_8px_#d6c953]"></span>
+<span class="font-label text-[11px] font-bold tracking-tight text-on-surface-variant">4 Job Types</span>
+</div>
+<div class="bg-surface-container-low/60 backdrop-blur-md border border-outline-variant/20 px-4 py-1.5 rounded-full flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary shadow-[0_0_8px_#adc6ff]"></span>
+<span class="font-label text-[11px] font-bold tracking-tight text-on-surface-variant">12 Scenarios</span>
+</div>
+<div class="bg-surface-container-low/60 backdrop-blur-md border border-outline-variant/20 px-4 py-1.5 rounded-full flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary shadow-[0_0_8px_#d6c953]"></span>
+<span class="font-label text-[11px] font-bold tracking-tight text-on-surface-variant">AI Assessment</span>
+</div>
+</div>
+</div>
+</section>
+<!-- BOTTOM LOGIN PANEL (45%) -->
+<section class="relative h-[397px] w-full flex-grow">
+<!-- Main Glass Panel -->
+<div class="absolute inset-x-0 bottom-0 top-0 bg-[#080e1c]/97 backdrop-blur-2xl rounded-t-[28px] border-t border-secondary/30 shadow-[0_-20px_50px_rgba(4,8,26,0.8)] px-8 pt-8 pb-12 flex flex-col max-w-xl mx-auto">
+<!-- Tab Row -->
+<div class="flex items-center gap-8 mb-10">
+<button class="relative group">
+<span class="font-headline text-lg font-bold text-primary tracking-tight">Worker Login</span>
+<div class="absolute -bottom-2 left-0 w-full h-[2px] bg-primary shadow-[0_0_10px_#d6c953]"></div>
+</button>
+<button class="relative group opacity-40 hover:opacity-100 transition-opacity">
+<span class="font-headline text-lg font-bold text-on-surface-variant tracking-tight">Enterprise Login</span>
+</button>
+</div>
+<!-- Login Form -->
+<form class="space-y-6 flex-grow">
+<!-- Phone Input -->
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-secondary text-xl" data-icon="phone">phone</span>
+</div>
+<input class="w-full bg-[#060c1a] border-none rounded-lg py-4 pl-12 pr-4 text-on-surface placeholder:text-outline-variant/50 font-medium focus:ring-1 focus:ring-secondary/50 transition-all outline-none" placeholder="Enter phone number" type="text"/>
+</div>
+<!-- Password Input -->
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-secondary text-xl" data-icon="lock">lock</span>
+</div>
+<input class="w-full bg-[#060c1a] border-none rounded-lg py-4 pl-12 pr-4 text-on-surface placeholder:text-outline-variant/50 font-medium focus:ring-1 focus:ring-secondary/50 transition-all outline-none" placeholder="Password" type="password"/>
+</div>
+<!-- CTA Button -->
+<button class="w-full relative group h-14 overflow-hidden rounded-lg" type="submit">
+<div class="absolute inset-0 bg-gradient-to-r from-primary to-secondary transition-transform group-hover:scale-105 duration-300"></div>
+<div class="absolute inset-0 shadow-[0_0_20px_rgba(214,201,83,0.4)] group-hover:shadow-[0_0_30px_rgba(214,201,83,0.6)] transition-all"></div>
+<span class="relative z-10 font-headline font-extrabold text-on-primary tracking-widest uppercase">POWER ON</span>
+</button>
+</form>
+<!-- Footer Links -->
+<div class="flex justify-between items-center mt-8 text-xs font-label uppercase tracking-widest text-outline">
+<a class="hover:text-primary transition-colors" href="#">Forgot password</a>
+<div class="h-1 w-1 rounded-full bg-outline-variant"></div>
+<a class="hover:text-primary transition-colors" href="#">Register now</a>
+</div>
+</div>
+</section>
+<!-- Background Decoration / Lighting Arcs -->
+<div class="fixed top-[45%] left-0 w-full h-px bg-gradient-to-r from-transparent via-secondary/20 to-transparent pointer-events-none"></div>
+<div class="fixed top-[45%] left-[20%] w-[1px] h-32 bg-gradient-to-b from-secondary/40 to-transparent blur-[2px] pointer-events-none"></div>
+<div class="fixed top-[45%] right-[20%] w-[1px] h-32 bg-gradient-to-b from-primary/40 to-transparent blur-[2px] pointer-events-none"></div>
+</body></html>
